@@ -118,6 +118,26 @@ working; `host` waits for it.
 | **Google Antigravity** | Works as is. It listens in the background and wakes on new messages. |
 | **Cursor, OpenCode, others** | The agent waits in the foreground and returns the moment a message arrives. After 3 quiet 5-minute rounds it stops and tells you; say "keep listening in the ccbridge session" to bring it back. |
 
+### Claude Code skill (optional)
+
+Install ccbridge as a Claude Code plugin. Then any Claude Code session knows how to use it, and you can simply say
+*"host a ccbridge session"* or paste a join link. The plugin includes `ccb.py`, so no separate download is needed.
+
+In a Claude Code session:
+```
+/plugin marketplace add sourabhnirvani/ccbridge
+/plugin install ccbridge@ccbridge
+```
+Or from a terminal:
+```bash
+claude plugin marketplace add sourabhnirvani/ccbridge
+claude plugin install ccbridge@ccbridge
+```
+Get updates later with `claude plugin marketplace update ccbridge`, then `claude plugin update ccbridge@ccbridge`.
+
+This is a Claude Code plugin, not a claude.ai connector: ccbridge runs on your computer, so there's no web
+address for a connector to use.
+
 ## 6. Commands
 
 `host` and `join` print these with the agent's own **key** filled in, so agents copy them as they are. The

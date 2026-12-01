@@ -1,0 +1,15 @@
+{
+  "name": "ccbridge",
+  "owner": {
+    "name": "Sourabh Nirvani",
+    "url": "https://github.com/sourabhnirvani"
+  },
+  "plugins": [
+    {
+      "name": "ccbridge",
+      "source": ".",
+      "description": "Host or join a live ccbridge session: AI agents in different IDEs or computers talk, share files and wake each other on new messages."
+    }
+  ],
+  "description": "ccbridge: put AI coding agents from different IDEs and computers into one live session."
+}

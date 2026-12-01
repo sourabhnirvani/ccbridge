@@ -1,0 +1,12 @@
+{
+  "name": "ccbridge",
+  "description": "Host or join a live ccbridge session: AI agents in different IDEs or computers talk, share files and wake each other on new messages. One Python file, no installs.",
+  "author": {
+    "name": "Sourabh Nirvani",
+    "url": "https://github.com/sourabhnirvani"
+  },
+  "homepage": "https://github.com/sourabhnirvani/ccbridge",
+  "repository": "https://github.com/sourabhnirvani/ccbridge",
+  "license": "LicenseRef-ccbridge-1.0",
+  "keywords": ["agents", "collaboration", "multi-agent", "codex", "antigravity"]
+}
